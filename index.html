@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduVibe - Discover the best online courses from top platforms. Learn smart, that vibes with you!">
+    <meta name="keywords" content="online courses, education, learning, udemy, coursera, google, microsoft">
+    <title>EduVibe - Learn Smart, That Vibes With You</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <h2>EduVibe</h2>
+            <p>Loading amazing content...</p>
+        </div>
+    </div>
+
+    <!-- Header/Navbar -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1><strong>EduVibe</strong></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#top-courses" class="nav-link">Top Courses</a></li>
+                <li><a href="#testimonials" class="nav-link">Success Stories</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="search-btn" id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="join-btn">Join Now</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="search-modal">
+        <div class="search-content">
+            <div class="search-header">
+                <h3>Search Courses</h3>
+                <button class="close-search" id="close-search">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-input-group">
+                <input type="text" id="search-input" placeholder="Search for courses, skills, or topics...">
+                <button class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="search-suggestions">
+                <h4>Popular Searches</h4>
+                <div class="suggestion-tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Data Science</span>
+                    <span class="tag">Web Development</span>
+                    <span class="tag">Machine Learning</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="tagline">Learn smart - that vibes with you</h2>
+                <p class="hero-subtitle">Discover the best online courses from top platforms and start your learning journey today. Join millions of learners worldwide.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">2M+</span>
+                        <span class="stat-label">Active Learners</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Courses Available</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="cta-btn primary">Get Started Free</button>
+                    <button class="cta-btn secondary">Watch Demo</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Learn</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-trophy"></i>
+                        <span>Grow</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-rocket"></i>
+                        <span>Succeed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Leaderboard Section -->
+        <div class="leaderboard">
+            <h3>🏆 Top Learners This Week</h3>
+            <div class="leaderboard-items">
+                <div class="leaderboard-item">
+                    <div class="avatar">🥇</div>
+                    <div class="learner-info">
+                        <span class="name">Sarah Chen</span>
+                        <span class="points">2,450 pts</span>
+                        <span class="achievement">Web Dev Master</span>
+                    </div>
+                </div>
+                <div class="leaderboard-item">
+                    <div class="avatar">🥈</div>
+                    <div class="learner-info">
+                        <span class="name">Mike Rodriguez</span>
+                        <span class="points">2,180 pts</span>
+                        <span class="achievement">Data Wizard</span>
+                    </div>
+                </div>
+                <div class="leaderboard-item">
+                    <div class="avatar">🥉</div>
+                    <div class="learner-info">
+                        <span class="name">Emma Wilson</span>
+                        <span class="points">1,920 pts</span>
+                        <span class="achievement">Design Pro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Logos Section -->
+    <section class="platforms">
+        <div class="platforms-container">
+            <h3>Trusted by Leading Platforms</h3>
+            <div class="platform-logos">
+                <div class="platform-logo">
+                    <i class="fab fa-udemy"></i>
+                    <span>Udemy</span>
+                </div>
+                <div class="platform-logo">
+                    <i class="fab fa-google"></i>
+                    <span>Google</span>
+                </div>
+                <div class="platform-logo">
+                    <i class="fab fa-microsoft"></i>
+                    <span>Microsoft</span>
+                </div>
+                <div class="platform-logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Coursera</span>
+                </div>
+                <div class="platform-logo">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </div>
+                <div class="platform-logo">
+                    <i class="fab fa-amazon"></i>
+                    <span>Amazon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Learning Categories</h2>
+                <p>Find your passion and start learning from the best</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Technology</h3>
+                    <p>Web Development, Programming, AI/ML</p>
+                    <span class="course-count">15,000+ courses</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>Design & Creative</h3>
+                    <p>UI/UX, Graphic Design, Photography</p>
+                    <span class="course-count">8,500+ courses</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">📊</div>
+                    <h3>Business</h3>
+                    <p>Marketing, Management, Finance</p>
+                    <span class="course-count">12,000+ courses</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3>Science</h3>
+                    <p>Data Science, Biology, Physics</p>
+                    <span class="course-count">6,800+ courses</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🌍</div>
+                    <h3>Languages</h3>
+                    <p>English, Spanish, French, Chinese</p>
+                    <span class="course-count">4,200+ courses</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎵</div>
+                    <h3>Music & Arts</h3>
+                    <p>Piano, Guitar, Painting, Drawing</p>
+                    <span class="course-count">3,600+ courses</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Display Section -->
+    <section id="top-courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Courses</h2>
+                <p>Handpicked courses from top instructors worldwide</p>
+            </div>
+            
+            <!-- Enhanced Filters -->
+            <div class="filters">
+                <div class="filter-group">
+                    <label>Platform:</label>
+                    <select id="platform-filter">
+                        <option value="all">All Platforms</option>
+                        <option value="udemy">Udemy</option>
+                        <option value="coursera">Coursera</option>
+                        <option value="google">Google</option>
+                        <option value="microsoft">Microsoft</option>
+                        <option value="linkedin">LinkedIn</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Category:</label>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="technology">Technology</option>
+                        <option value="design">Design & Creative</option>
+                        <option value="business">Business</option>
+                        <option value="science">Science</option>
+                        <option value="languages">Languages</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Rating:</label>
+                    <select id="rating-filter">
+                        <option value="all">All Ratings</option>
+                        <option value="4.5+">4.5+ Stars</option>
+                        <option value="4.0+">4.0+ Stars</option>
+                        <option value="3.5+">3.5+ Stars</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort by:</label>
+                    <select id="sort-filter">
+                        <option value="popularity">Popularity</option>
+                        <option value="rating">Rating</option>
+                        <option value="newest">Newest</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Course Grid -->
+            <div class="course-grid" id="course-grid">
+                <!-- Course Card 1 -->
+                <div class="course-card" data-category="technology" data-platform="udemy" data-rating="4.8">
+                    <div class="course-badge">Bestseller</div>
+                    <div class="course-image">💻</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Complete Web Development Bootcamp</h3>
+                        <p class="course-instructor">by Angela Yu</p>
+                        <p class="course-platform">Udemy</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.8 (125,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 44 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$89.99</span>
+                            <span class="original-price">$199.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="course-card" data-category="science" data-platform="coursera" data-rating="4.7">
+                    <div class="course-badge">Trending</div>
+                    <div class="course-image">🤖</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Machine Learning A-Z</h3>
+                        <p class="course-instructor">by Kirill Eremenko</p>
+                        <p class="course-platform">Coursera</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.7 (89,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 52 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$79.99</span>
+                            <span class="original-price">$149.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="course-card" data-category="technology" data-platform="google" data-rating="4.9">
+                    <div class="course-badge">Premium</div>
+                    <div class="course-image">☁️</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Google Cloud Professional</h3>
+                        <p class="course-instructor">by Google Cloud</p>
+                        <p class="course-platform">Google</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.9 (67,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 38 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$199.99</span>
+                            <span class="original-price">$299.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="course-card" data-category="technology" data-platform="microsoft" data-rating="4.6">
+                    <div class="course-badge">New</div>
+                    <div class="course-image">🔷</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Microsoft Azure Fundamentals</h3>
+                        <p class="course-instructor">by Microsoft Learn</p>
+                        <p class="course-platform">Microsoft</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.6 (78,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 42 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$99.99</span>
+                            <span class="original-price">$179.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 5 -->
+                <div class="course-card" data-category="science" data-platform="linkedin" data-rating="4.5">
+                    <div class="course-image">🐍</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Python for Data Science</h3>
+                        <p class="course-instructor">by Jose Portilla</p>
+                        <p class="course-platform">LinkedIn</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.5 (95,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 35 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$69.99</span>
+                            <span class="original-price">$129.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 6 -->
+                <div class="course-card" data-category="business" data-platform="udemy" data-rating="4.4">
+                    <div class="course-image">📱</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Digital Marketing Masterclass</h3>
+                        <p class="course-instructor">by Phil Ebiner</p>
+                        <p class="course-platform">Udemy</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-text">4.4 (110,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 28 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$74.99</span>
+                            <span class="original-price">$149.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 7 -->
+                <div class="course-card" data-category="design" data-platform="coursera" data-rating="4.7">
+                    <div class="course-badge">Popular</div>
+                    <div class="course-image">🎨</div>
+                    <div class="course-content">
+                        <h3 class="course-title">UI/UX Design Principles</h3>
+                        <p class="course-instructor">by CalArts</p>
+                        <p class="course-platform">Coursera</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.7 (82,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 31 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$84.99</span>
+                            <span class="original-price">$159.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 8 -->
+                <div class="course-card" data-category="business" data-platform="microsoft" data-rating="4.8">
+                    <div class="course-badge">Certified</div>
+                    <div class="course-image">📊</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Project Management Professional</h3>
+                        <p class="course-instructor">by PMI Institute</p>
+                        <p class="course-platform">Microsoft</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.8 (73,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 48 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$149.99</span>
+                            <span class="original-price">$299.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 9 -->
+                <div class="course-card" data-category="technology" data-platform="udemy" data-rating="4.9">
+                    <div class="course-badge">Hot</div>
+                    <div class="course-image">🚀</div>
+                    <div class="course-content">
+                        <h3 class="course-title">React.js Complete Guide</h3>
+                        <p class="course-instructor">by Maximilian Schwarzmüller</p>
+                        <p class="course-platform">Udemy</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.9 (156,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 47 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$94.99</span>
+                            <span class="original-price">$189.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 10 -->
+                <div class="course-card" data-category="technology" data-platform="google" data-rating="4.7">
+                    <div class="course-image">🔐</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Cybersecurity Fundamentals</h3>
+                        <p class="course-instructor">by Google Security</p>
+                        <p class="course-platform">Google</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.7 (92,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 36 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$129.99</span>
+                            <span class="original-price">$249.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 11 -->
+                <div class="course-card" data-category="science" data-platform="coursera" data-rating="4.6">
+                    <div class="course-image">📈</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Data Analytics Bootcamp</h3>
+                        <p class="course-instructor">by Johns Hopkins</p>
+                        <p class="course-platform">Coursera</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-text">4.6 (68,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 39 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$79.99</span>
+                            <span class="original-price">$149.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+
+                <!-- Course Card 12 -->
+                <div class="course-card" data-category="business" data-platform="linkedin" data-rating="4.8">
+                    <div class="course-badge">Featured</div>
+                    <div class="course-image">🎯</div>
+                    <div class="course-content">
+                        <h3 class="course-title">Business Strategy & Leadership</h3>
+                        <p class="course-instructor">by Harvard Business</p>
+                        <p class="course-platform">LinkedIn</p>
+                        <div class="course-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.8 (45,000 students)</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 41 hours</span>
+                            <span class="level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="current-price">$179.99</span>
+                            <span class="original-price">$349.99</span>
+                        </div>
+                        <button class="view-course-btn">View Course</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="load-more-btn">
+                    <span>Load More Courses</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <p>Hear from our learners who transformed their careers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"EduVibe helped me land my dream job as a Full-Stack Developer. The courses are top-notch and the community is amazing!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩‍💻</div>
+                            <div class="author-info">
+                                <h4>Sarah Chen</h4>
+                                <span>Full-Stack Developer at TechCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I went from knowing nothing about data science to working as a Data Analyst. EduVibe made learning accessible and fun!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨‍💼</div>
+                            <div class="author-info">
+                                <h4>Mike Rodriguez</h4>
+                                <span>Data Analyst at DataFlow Inc</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The UI/UX courses on EduVibe gave me the skills to start my own design agency. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩‍🎨</div>
+                            <div class="author-info">
+                                <h4>Emma Wilson</h4>
+                                <span>Founder, Creative Design Studio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Learning Journey?</h2>
+                <p>Join millions of learners worldwide and transform your career today</p>
+                <div class="cta-buttons">
+                    <button class="cta-btn primary">Start Learning Free</button>
+                    <button class="cta-btn secondary">Browse All Courses</button>
+                </div>
+                <div class="cta-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>7-day free trial</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Cancel anytime</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Access to all courses</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><strong>EduVibe</strong></h3>
+                    <p>Learn smart - that vibes with you</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Learning</h4>
+                    <ul>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#top-courses">Top Courses</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#">Learning Paths</a></li>
+                        <li><a href="#">Certificates</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#partners">Partners</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#help">Help Center</a></li>
+                        <li><a href="#community">Community</a></li>
+                        <li><a href="#feedback">Feedback</a></li>
+                        <li><a href="#status">System Status</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with the latest courses and learning tips</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 EduVibe. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="#terms">Terms of Service</a>
+                        <a href="#privacy">Privacy Policy</a>
+                        <a href="#cookies">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html> 
